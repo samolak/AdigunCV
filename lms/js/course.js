@@ -1,0 +1,36 @@
+// Each week: [title, what they learn, what they make]
+const COURSE = [
+  { intro: 'No typing needed at first. Learners tap blocks and watch Python appear, then start changing the numbers and words themselves.', weeks: [
+    ['Hello, Pip', 'A program is a list of commands, run in order', 'Swim Pip home in three lagoons'],
+    ['Which way?', 'Left and right from Pip\'s point of view', 'Draw a lagoon on paper and code a friend through it'],
+    ['Pearl diver', 'Planning steps before pressing Run', 'A pearl route with the steps written down first'],
+    ['Bug hunters', 'Finding and fixing mistakes; a bug is normal', 'Fix five broken programs'],
+    ['Again and again', 'Repeating with for and range', 'A long swim in four lines or fewer'],
+    ['Pip speaks', 'print() and text in quotes', 'A joke or story that Pip tells'],
+    ['Shape swim', 'Loops that turn', 'Draw a square, a triangle and a star'],
+    ['Ask me', 'input() and remembering an answer', 'A program that greets you by name'],
+    ['Clever helpers', 'What AI is, that it makes mistakes, and never sharing private details', 'Spot three wrong answers from a pretend AI'],
+    ['Lagoon show', 'Putting it all together', 'Design a lagoon, solve it, and show it to family'] ] },
+  { intro: 'Typing from the first week. Blocks stay on screen as a reminder, and disappear from week five.', weeks: [
+    ['Typing Python', 'Commands, brackets, spelling and reading error messages', 'Repair a scrambled program'],
+    ['Remember a number', 'Variables and simple sums', 'A pocket-money calculator'],
+    ['Words and answers', 'Text, input() and turning text into numbers', 'A silly story maker'],
+    ['Decisions', 'if, elif, else and comparing', 'A quiz that keeps score'],
+    ['Loops that count', 'for, range and loops with decisions inside', 'A times-table trainer'],
+    ['Loops that wait', 'while, and escaping an endless loop', 'Guess the number'],
+    ['Teach Pip a trick', 'Functions and inputs to functions', 'A pattern drawn from your own commands'],
+    ['Lists', 'Storing, adding, choosing at random', 'A treasure bag or a team picker'],
+    ['Ask AI well', 'Asking for a hint and checking the answer yourself', 'Improve a project with one AI suggestion, and explain it'],
+    ['Game week', 'Planning, building and testing', 'A text adventure that a friend can play'] ] },
+  { intro: 'Python first, then web pages, then a small project that uses both sets of skills. Complete beginners take Builders weeks one to six at double speed first.', weeks: [
+    ['Python refresher', 'Functions, return values and testing', 'A small toolbox of tested functions'],
+    ['Lists and dictionaries', 'Choosing the right way to store information', 'A contact or football-table program'],
+    ['Rules or learning?', 'A rule-based chatbot next to how AI models learn from examples', 'Your own chatbot, with a list of what it gets wrong'],
+    ['HTML', 'Headings, paragraphs, lists, links and images', 'A page about something you love'],
+    ['CSS', 'Colour, spacing, fonts and the box model', 'A styled profile card with no private details'],
+    ['Layout', 'Flexbox and pages that fit a phone', 'A three-section site'],
+    ['JavaScript basics', 'Variables, functions and clicks, compared with Python', 'A button that changes the page'],
+    ['Interactive pages', 'Reading a form and updating the screen', 'A to-do list or quiz page'],
+    ['Working with AI', 'Reviewing AI-written code, giving credit, privacy', 'Find and fix the bugs in code an AI wrote'],
+    ['Launch', 'Planning, feedback and presenting', 'A finished site shown to the group'] ] },
+];
